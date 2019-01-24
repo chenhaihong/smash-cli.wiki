@@ -1,5 +1,11 @@
 smash-cli 是一个十分轻量的任务管理与执行工具。可以使用它快速配置想要的工作任务。
 
+在使用之前，需要安装好它：
+
+```
+$ npm i -g smash-cli
+```
+
 ## 使用
 
 1. [下载模板](https://github.com/chenhaihong/smash-cli/wiki/%E4%B8%8B%E8%BD%BD%E6%A8%A1%E6%9D%BF)
